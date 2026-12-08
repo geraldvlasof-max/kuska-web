@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-07",
+  "fuente": "https://build.protomaps.com/20261207.pmtiles",
+  "rectangulo": [
+    -77.2,
+    -12.3,
+    -76.75,
+    -11.85
+  ],
+  "zoomMaximo": 15,
+  "bytes": 21430040
+}
